@@ -8,13 +8,19 @@
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
+    "@radix-ui/react-slot": "^1.5.3",
     "@react-three/fiber": "^9",
     "@tanstack/react-query": "^5",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
     "konva": "^10",
+    "lucide-react": "^1.91.0",
     "react": "^19",
     "react-dom": "^19",
     "react-konva": "^19",
-    "three": "^0.183.0"
+    "tailwind-merge": "^3.7.3",
+    "three": "^0.183.0",
+    "tw-animate-css": "^1.4.0"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4",
@@ -22,6 +28,7 @@
     "@types/react-dom": "^19",
     "@types/three": "^0.183.0",
     "@vitejs/plugin-react": "^5",
+    "shadcn": "^4.24.1",
     "tailwindcss": "^4",
     "typescript": "^5.9",
     "vite": "^7"

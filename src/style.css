@@ -1,21 +1,25 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "./lib/design-system/primitives.css";
+@import "./lib/design-system/semantics.css";
 
-body {
-  background: #f8f6f0;
-  color: #292a24;
+@layer base {
+  body {
+    @apply m-0 bg-workspace font-sans text-foreground;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-ring;
+  }
 }
 
-select,
-input[type='number'] {
-  min-width: 0;
-  border: 1px solid #d6d3d1;
-  border-radius: 6px;
-  background: white;
-  padding: 0.45rem 0.55rem;
-  font-size: 1rem;
-}
+@layer utilities {
+  .plan-field {
+    @apply min-w-0 rounded-[7px] border border-input bg-background px-2.5 py-[7px] text-sm;
+  }
 
-button,
-select {
-  cursor: pointer;
+  .plan-canvas {
+    @apply relative h-[clamp(340px,66vh,740px)] touch-none overflow-hidden rounded-[10px] border border-border;
+    background: radial-gradient(circle, var(--canvas-grid) 1px, transparent 1px) 0 0 / 19px 19px, var(--canvas);
+  }
 }

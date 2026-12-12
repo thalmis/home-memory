@@ -1,0 +1,41 @@
+@layer base {
+  /* Only semantic mappings reference palette primitives. */
+  :root {
+    --palette-linen: #F2F1EA;
+    --palette-night: #18231E;
+    --palette-paper: #FCFBF5;
+    --palette-panel: #202E26;
+    --palette-ink: #27382D;
+    --palette-snow: #E2EEE4;
+    --palette-forest: #35634E;
+    --palette-mint: #9BCCAF;
+    --palette-sage: #DFEBE2;
+    --palette-grove: #2B3E35;
+    --palette-herb: #E5EDDE;
+    --palette-moss: #475C4D;
+    --palette-mist: #ADC0B2;
+    --palette-rust: #8A3E34;
+    --palette-rose: #FFB4A8;
+    --palette-ochre: #79511A;
+    --palette-gold: #F1C780;
+    --palette-outline: #718675;
+    --palette-silver: #859A8B;
+    --palette-shade: #24352B;
+    --palette-grid: #A8B8A4;
+    --palette-grid-dark: #536A5A;
+    --palette-oak: #EEE4D4;
+    --palette-oak-dark: #493D30;
+    --palette-leaf: #E4EADF;
+    --palette-leaf-dark: #344738;
+    --palette-water: #DFE9E9;
+    --palette-water-dark: #2F4547;
+    --palette-petal: #EFE2DC;
+    --palette-petal-dark: #4B3737;
+    --palette-clay: #BD7656;
+    --palette-clay-dark: #D99879;
+    --palette-wood: #A58055;
+    --palette-wood-dark: #C7A376;
+    --palette-teal: #698B88;
+    --palette-teal-dark: #97BCB6;
+  }
+}
